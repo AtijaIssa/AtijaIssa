@@ -7,7 +7,3 @@ Trabalho como analista de dados geoespaciais e possuo competências em Ciência 
 
 
 Uso de forma eficiente as seguintes ferramentas: QGIS, Python, SQL, Excel e Tableau.
-
-## Projectos
-
-[Ver o meu portfólio](Analise_de_Dados_Geoespaciais_Portfolio-)
